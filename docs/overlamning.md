@@ -18,7 +18,7 @@ Det h채r dokumentet beskriver hur putsson.se 채r uppbyggd och hur en ny byr책 s�
 - Next.js 16 (App Router), React 19, TypeScript och Tailwind CSS v4
 - Kontaktformul채ret skickar e-post via AWS SES fr책n en Server Action (`app/actions/contact.ts`)
 - Tester: Vitest (enhetstester) och Playwright (end-to-end)
-- Node.js 20 eller senare
+- Node.js 22.13 eller senare i 22-serien, eller 24 och senare
 
 Mer detaljer finns i [architecture.md](./architecture.md) och [deployment.md](./deployment.md).
 
