@@ -27,7 +27,7 @@ All user-facing text is in Swedish.
 
 ### Prerequisites
 
-- Node.js 20+
+- Node.js 22.13+ or 24+
 - npm
 
 ### Installation
